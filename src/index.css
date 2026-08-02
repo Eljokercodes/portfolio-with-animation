@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Work+Sans:ital,wght@0,100;1,100&display=swap");
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+html{
+   font-family: "Roboto", sans-serif;
+   letter-spacing: 0.1px;
+   scroll-behavior: smooth;
+}
+:root {
+  --primary: #000;
+  --secondary: rgb(24 24 27);
+  --border: rgba(63,63,70,0.4);
+  --title:rgb(244 244 245);
+  --subtitle:rgb(161 161 170);
+  --bgHeader:rgb(39 39 42);
+  --blue:rgb(93 188 252);
+  --icon-hover:#d4d4d8;
+}
+
+.light {
+  --primary: #fff;
+  --secondary: #fff(24 24 27);
+  --border: rgba(202,202,202,0.518);
+  --title:rgb(39 39 42);
+  --subtitle:rgb(82 82 91);
+  --bgHeader:rgb(253 253 253);
+  --blue:rgb(0 149 246);
+  --icon-hover:#333;
+}
+
+body {
+  background-color: var(--primary);
+  color: #fff;
+  
+}
+
+
+.container{
+  width: 80%;
+  border: 2px solid var(--border);
+  margin-left: auto;
+  margin-right: auto;
+  background-color: var(--secondary);
+  padding: 0  4.8rem;
+}
+
+.divider{
+  border-bottom: 1px solid var(--border);
+  margin: 3rem 0;
+  width: calc(100% + 9.6rem );
+  margin-left: -4.8rem;
+}
+
+li{
+  list-style: none;
+
+}
+
+a{
+  text-decoration: none;
+  color: initial;
+  transition: 0.2s;
+}
+a:hover{
+  cursor: pointer;
+}
+.flex{
+  display: flex;
+  align-items: center;
+}
+
+
+button{
+  all: unset;
+  cursor: pointer;
+}
+
+button:active{
+  scale: 0.9;
+}
+
+button:disabled{
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.srollTop{
+  background-color: rgba(25, 118, 210, 0.88);
+  color: white;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  position: fixed;
+  bottom: 2rem;
+  right: 3%;
+  text-align: center;
+  border: 1px solid #ffffff3e;
+  font-size: 1.4rem;
+  transition: 0.3s;
+}
+
+.srollTop:hover{
+  background-color: rgb(25, 118, 210);
+}
+
+
+
+
+@media (max-width:1000px) {
+  .container{
+  width: 90%;
+  padding: 0 1.7rem;
+}
+
+.divider{
+  width: calc(100% + 3.4rem );
+  margin-left: -1.7rem;
+}
+}
+@media (max-width:600px) {
+  .container{
+  width: 98%;
+  padding: 0 1.7rem;
+}
+
+.srollTop{
+  width: 2.2rem;
+  height: 2.2rem;
+  opacity: 0.6;
+}
+}

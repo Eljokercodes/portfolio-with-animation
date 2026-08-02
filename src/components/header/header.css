@@ -1,0 +1,142 @@
+header.flex{
+    justify-content: space-between;
+    padding:0 2.4rem;
+    margin-top: 1.2rem;
+    
+}
+
+
+
+header ul.flex{
+    gap:16px;
+}
+
+header ul li a{
+    color: var(--title);
+    opacity: 0.9;
+    font-size: 0.88rem;
+    font-weight: bold;
+    
+}
+
+header ul li a:hover{
+    color: var(--blue);
+    opacity: 1;
+    font-size: 0.9rem;
+    
+}
+
+header button{
+    font-size: 1.2rem;
+}
+
+
+
+header.flex nav{
+    background-color: var(--bgHeader);
+    padding: 0.77rem 1.5rem;
+    border-radius: 55px;
+    box-shadow: 1px 1px 40px rgb(49 ,48 ,48, 0.292);
+}
+
+header button.menu{
+    display: none;
+}
+
+/* icons pop up */
+
+header .icon-menu ,header button.mode{
+    background-color: var(--bgHeader);
+    width: 2.5rem;
+    height: 2.5rem;
+    justify-content: center;
+    text-align: center;
+    border-radius: 50%;
+    color: var(--subtitle);
+    border: 1px solid rgba(250, 162, 114, 0.244);
+    transition: 0.2s;
+}
+
+header .icon-menu:hover ,header button.mode:hover{
+    color: var(--title);
+    border: 1px solid rgb(250, 162, 114);
+}
+
+header .icon-cancel{
+    font-size: 1.2rem;
+    color: var(--subtitle);
+    transition: 0.3s;
+}
+
+header .icon-cancel:hover{
+    font-size: 1.4rem;
+    color: crimson;
+    rotate: 180deg;
+}
+
+/* pop up */
+
+
+header .fixed{
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background-color: rgba(40, 40, 48, 0.91);
+    backdrop-filter: blur(3px);
+}
+
+
+@keyframes moveOn {
+    0% {scale: 0;}
+    60% {scale: 1.2;}
+    100% {scale: 1;}
+}
+
+
+
+
+
+
+
+header .fixed ul.model{
+    animation:moveOn 0.7s 1 ;
+    width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2rem;
+    border-radius: 2rem;
+    padding: 1rem 2rem;
+    background-color: var(--secondary);
+}
+
+
+header .fixed ul.model li{
+    border-bottom: 1px solid var(--border);
+    padding-top: 0.5rem;
+    padding-bottom: 0.77rem;
+}
+
+header .fixed ul.model li:first-child{
+    text-align: right;
+    border: none;
+    padding-top: 2rem;
+    padding-bottom: 0.2rem;
+    margin-top: -1rem;
+}
+header .fixed ul.model li:last-child{
+    border-bottom: none;
+}
+
+header .fixed ul.model li a{
+    font-size: 1rem;
+}
+
+
+
+
+@media (max-width:700px) {
+    header.flex nav{display: none;}
+    header button.menu{
+    display: block;
+}
+}
